@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About LAYMO | Our Story</title>
+  <meta name="description" content="The story of LAYMO, a specialty café and roastery built on quality, roasting craft and community.">
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <!-- stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- header and navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="LAYMO Café and Roastery - home">
+        <strong>LAYMO</strong><span>CAFÉ &amp; ROASTERY</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About us</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="order.html">Order <span class="badge" id="cart-count" hidden>0</span></a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <header class="page-band">
+      <div class="container">
+        <h1>About LAYMO</h1>
+        <p>A specialty café and roastery.</p>
+      </div>
+    </header>
+
+    <!-- story -->
+    <section aria-labelledby="story-title">
+      <div class="container grid-2" style="grid-template-columns: .9fr 1.1fr;">
+        <figure class="photo-frame">
+          <img src="images/about-beans.jpg" alt="Hands holding freshly roasted coffee beans">
+        </figure>
+        <div>
+          <h2 id="story-title">Our story</h2>
+          <p>LAYMO was born from a simple belief: coffee brings people together. We are a specialty café and roastery dedicated to exceptional coffee, crafted with passion and served with warmth.</p>
+			<p>This café was founded with a deep passion for coffee; its owner has an intense love for the beverage and, driven by this passion, sought to spread the culture of specialty coffee and advance the coffee sector in his beloved homeland.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- steps -->
+    <section aria-labelledby="steps-title" style="background: var(--white);">
+      <div class="container" style="padding-top:0">
+        <h2 id="steps-title">From bean to cup</h2>
+        <ol class="steps grid-3">
+          <li><h3>Choose</h3><p>We pick beans for flavour and quality.</p></li>
+          <li><h3>Roast</h3><p>Small batches are roasted in-house, with care.</p></li>
+          <li><h3>Serve</h3><p>Every drink is brewed fresh and served with a smile.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="quote" aria-label="Our belief">
+      <div class="container">
+        <p>Good coffee, great vibes.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 LAYMO Café &amp; Roastery</p>
+      <ul>
+        <li><a href="https://www.instagram.com/laymo.l6" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="contact.html#privacy">Privacy</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

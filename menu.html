@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | LAYMO Café & Roastery</title>
+  <meta name="description" content="Browse the LAYMO menu: hot coffee, cold coffee, sweets and other drinks with prices in OMR.">
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <!-- stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- header and navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="LAYMO Café and Roastery - home">
+        <strong>LAYMO</strong><span>CAFÉ &amp; ROASTERY</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="menu.html" aria-current="page">Menu</a></li>
+          <li><a href="order.html">Order <span class="badge" id="cart-count" hidden>0</span></a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-band">
+      <div class="container">
+        <h1>Our menu</h1>
+        <p>Good coffee, great vibes. Tap <strong>Add to order</strong> on anything you like, then check out for pickup. All prices are in OMR.</p>
+      </div>
+    </header>
+
+    <section aria-labelledby="category-title">
+      <div class="container">
+        <!-- category buttons -->
+        <div class="chips" role="tablist" aria-label="Menu categories">
+          <button class="chip" id="chip-hot" role="tab" type="button" aria-selected="true" aria-controls="panel-hot">Hot coffee</button>
+          <button class="chip" id="chip-cold" role="tab" type="button" aria-selected="false" aria-controls="panel-cold">Cold coffee</button>
+          <button class="chip" id="chip-sweets" role="tab" type="button" aria-selected="false" aria-controls="panel-sweets">Sweets</button>
+          <button class="chip" id="chip-others" role="tab" type="button" aria-selected="false" aria-controls="panel-others">Others</button>
+        </div>
+        <h2 id="category-title">Hot coffee</h2>
+
+        <!-- menu cards -->
+        <div id="menu-sections">
+          <div class="menu-panel" id="panel-hot" role="tabpanel" aria-labelledby="chip-hot">
+            <!-- Hot coffee -->
+            <div class="menu-grid">
+            <article class="menu-card" data-name="Hot Espresso" data-price="1.2">
+              <div class="card-media">
+                <img src="images/hot-espresso.jpg" alt="Espresso in a white cup" loading="lazy">
+                <span class="card-price">1.2 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Hot Espresso</h3>
+                <p>Rich and bold.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Hot Espresso">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Hot Espresso">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card" data-name="Hot Latte" data-price="1.6">
+              <div class="card-media">
+                <img src="images/hot-latte.jpg" alt="Latte with heart latte art" loading="lazy">
+                <span class="card-price">1.6 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Hot Latte</h3>
+                <p>Smooth espresso with steamed milk.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Hot Latte">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Hot Latte">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card" data-name="Hot Cappuccino" data-price="1.8">
+              <div class="card-media">
+                <img src="images/hot-cappuccino.jpg" alt="Cappuccino in a white cup" loading="lazy">
+                <span class="card-price">1.8 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Hot Cappuccino</h3>
+                <p>Espresso with velvety foam.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Hot Cappuccino">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Hot Cappuccino">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card" data-name="Hot V60" data-price="1.8">
+              <div class="card-media">
+                <img src="images/hot-v60.jpg" alt="V60 pour-over coffee brewing" loading="lazy">
+                <span class="card-price">1.8 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Hot V60</h3>
+                <p>Hand-poured filter coffee.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Hot V60">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Hot V60">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            </div>
+          </div>
+          <div class="menu-panel" id="panel-cold" role="tabpanel" aria-labelledby="chip-cold" hidden>
+            <!-- Cold coffee -->
+            <div class="menu-grid">
+            <article class="menu-card" data-name="Iced Latte" data-price="1.8">
+              <div class="card-media">
+                <img src="images/cold-latte.jpg" alt="Iced latte in a glass" loading="lazy">
+                <span class="card-price">1.8 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Iced Latte</h3>
+                <p>Espresso and cold milk over ice.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Iced Latte">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Iced Latte">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card" data-name="Iced Mocha" data-price="1.7">
+              <div class="card-media">
+                <img src="images/cold-mocha.jpg" alt="Iced mocha with ice cubes" loading="lazy">
+                <span class="card-price">1.7 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Iced Mocha</h3>
+                <p>Chocolate and coffee, chilled.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Iced Mocha">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Iced Mocha">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card" data-name="Iced Americano" data-price="1.3">
+              <div class="card-media">
+                <img src="images/cold-americano.jpg" alt="Iced americano in a small glass" loading="lazy">
+                <span class="card-price">1.3 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Iced Americano</h3>
+                <p>Clean and refreshing.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Iced Americano">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Iced Americano">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card" data-name="Cold V60" data-price="2.0">
+              <div class="card-media">
+                <img src="images/cold-v60.jpg" alt="Cold V60 brew in a glass server" loading="lazy">
+                <span class="card-price">2.0 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Cold V60</h3>
+                <p>Slow-brewed and bright.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Cold V60">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Cold V60">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            </div>
+          </div>
+          <div class="menu-panel" id="panel-sweets" role="tabpanel" aria-labelledby="chip-sweets" hidden>
+            <!-- Sweets -->
+            <div class="menu-grid">
+            <article class="menu-card" data-name="Cheesecake" data-price="2.2">
+              <div class="card-media">
+                <img src="images/sweet-cheesecake.jpg" alt="Cheesecake slice with cherry sauce" loading="lazy">
+                <span class="card-price">2.2 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Cheesecake</h3>
+                <p>Creamy, with cherry sauce.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Cheesecake">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Cheesecake">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card" data-name="Cookies" data-price="1.2">
+              <div class="card-media">
+                <img src="images/sweet-cookies.jpg" alt="Stack of chocolate chip cookies" loading="lazy">
+                <span class="card-price">1.2 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Cookies</h3>
+                <p>Soft and chocolatey.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Cookies">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Cookies">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card" data-name="Tiramisu" data-price="1.8">
+              <div class="card-media">
+                <img src="images/sweet-tiramisu.jpg" alt="Slice of tiramisu on a plate" loading="lazy">
+                <span class="card-price">1.8 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Tiramisu</h3>
+                <p>Coffee-soaked classic.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Tiramisu">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Tiramisu">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card" data-name="Brownies" data-price="1.6">
+              <div class="card-media">
+                <img src="images/sweet-brownies.jpg" alt="Chocolate brownies" loading="lazy">
+                <span class="card-price">1.6 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Brownies</h3>
+                <p>Fudgy and rich.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Brownies">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Brownies">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            </div>
+          </div>
+          <div class="menu-panel" id="panel-others" role="tabpanel" aria-labelledby="chip-others" hidden>
+            <!-- Others -->
+            <div class="menu-grid">
+            <article class="menu-card" data-name="Matcha" data-price="2.4">
+              <div class="card-media">
+                <img src="images/other-matcha.jpg" alt="Iced matcha latte" loading="lazy">
+                <span class="card-price">2.4 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Matcha</h3>
+                <p>Iced matcha with milk.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Matcha">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Matcha">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card" data-name="Milk" data-price="0.5">
+              <div class="card-media">
+                <img src="images/other-milk.jpg" alt="Glass of milk" loading="lazy">
+                <span class="card-price">0.5 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Milk</h3>
+                <p>Fresh and simple.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Milk">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Milk">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card" data-name="Mango Smoothie" data-price="1.8">
+              <div class="card-media">
+                <img src="images/other-mango.jpg" alt="Two mango smoothies" loading="lazy">
+                <span class="card-price">1.8 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Mango Smoothie</h3>
+                <p>Fresh mango, blended.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Mango Smoothie">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Mango Smoothie">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card" data-name="Hot Chocolate" data-price="1.4">
+              <div class="card-media">
+                <img src="images/other-chocolate.jpg" alt="Hot chocolate with cream" loading="lazy">
+                <span class="card-price">1.4 OMR</span>
+              </div>
+              <div class="card-body">
+                <h3>Hot Chocolate</h3>
+                <p>Topped with cream.</p>
+                <div class="card-actions">
+                  <button class="btn btn-dark add-btn" type="button" data-action="plus">Add to order</button>
+                  <span class="stepper" hidden>
+                    <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Hot Chocolate">&minus;</button>
+                    <output class="qty" aria-live="polite">0</output>
+                    <button type="button" class="step-btn" data-action="plus" aria-label="Add one Hot Chocolate">+</button>
+                  </span>
+                </div>
+              </div>
+            </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- order bar -->
+    <div class="cart-bar" id="cart-bar" role="status" aria-live="polite" hidden>
+      <span><strong id="bar-count">0 items</strong> &middot; <span id="bar-total">0.0 OMR</span></span>
+      <a class="btn" href="order.html">Review &amp; checkout</a>
+    </div>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 LAYMO Café &amp; Roastery</p>
+      <ul>
+        <li><a href="https://www.instagram.com/laymo.l6" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="contact.html#privacy">Privacy</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

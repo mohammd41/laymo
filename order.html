@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order for Pickup | LAYMO Café &amp; Roastery</title>
+  <meta name="description" content="Order your LAYMO coffee and sweets online, then pay and collect at the café.">
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <!-- stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- header and navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="LAYMO Café and Roastery - home">
+        <strong>LAYMO</strong><span>CAFÉ &amp; ROASTERY</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="order.html" aria-current="page">Order <span class="badge" id="cart-count" hidden>0</span></a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-band">
+      <div class="container">
+        <h1>Order for pickup</h1>
+        <p>Choose your drinks and sweets, send your order, then pay and collect at the café. No card details are needed online.</p>
+      </div>
+    </header>
+
+    <section aria-labelledby="order-title">
+      <div class="container order-layout">
+
+        <!-- item list -->
+        <div id="order-items">
+          <h2 id="order-title">1. Choose your items</h2>
+          <section class="order-group" aria-labelledby="group-0">
+            <h3 id="group-0">Hot coffee</h3>
+            <ul class="order-rows">
+            <li class="order-row" data-name="Hot Espresso" data-price="1.2">
+              <span class="order-name">Hot Espresso<small>1.2 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Hot Espresso">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Hot Espresso">+</button>
+              </span>
+            </li>
+            <li class="order-row" data-name="Hot Latte" data-price="1.6">
+              <span class="order-name">Hot Latte<small>1.6 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Hot Latte">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Hot Latte">+</button>
+              </span>
+            </li>
+            <li class="order-row" data-name="Hot Cappuccino" data-price="1.8">
+              <span class="order-name">Hot Cappuccino<small>1.8 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Hot Cappuccino">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Hot Cappuccino">+</button>
+              </span>
+            </li>
+            <li class="order-row" data-name="Hot V60" data-price="1.8">
+              <span class="order-name">Hot V60<small>1.8 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Hot V60">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Hot V60">+</button>
+              </span>
+            </li>
+            </ul>
+          </section>
+          <section class="order-group" aria-labelledby="group-1">
+            <h3 id="group-1">Cold coffee</h3>
+            <ul class="order-rows">
+            <li class="order-row" data-name="Iced Latte" data-price="1.8">
+              <span class="order-name">Iced Latte<small>1.8 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Iced Latte">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Iced Latte">+</button>
+              </span>
+            </li>
+            <li class="order-row" data-name="Iced Mocha" data-price="1.7">
+              <span class="order-name">Iced Mocha<small>1.7 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Iced Mocha">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Iced Mocha">+</button>
+              </span>
+            </li>
+            <li class="order-row" data-name="Iced Americano" data-price="1.3">
+              <span class="order-name">Iced Americano<small>1.3 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Iced Americano">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Iced Americano">+</button>
+              </span>
+            </li>
+            <li class="order-row" data-name="Cold V60" data-price="2.0">
+              <span class="order-name">Cold V60<small>2.0 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Cold V60">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Cold V60">+</button>
+              </span>
+            </li>
+            </ul>
+          </section>
+          <section class="order-group" aria-labelledby="group-2">
+            <h3 id="group-2">Sweets</h3>
+            <ul class="order-rows">
+            <li class="order-row" data-name="Cheesecake" data-price="2.2">
+              <span class="order-name">Cheesecake<small>2.2 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Cheesecake">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Cheesecake">+</button>
+              </span>
+            </li>
+            <li class="order-row" data-name="Cookies" data-price="1.2">
+              <span class="order-name">Cookies<small>1.2 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Cookies">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Cookies">+</button>
+              </span>
+            </li>
+            <li class="order-row" data-name="Tiramisu" data-price="1.8">
+              <span class="order-name">Tiramisu<small>1.8 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Tiramisu">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Tiramisu">+</button>
+              </span>
+            </li>
+            <li class="order-row" data-name="Brownies" data-price="1.6">
+              <span class="order-name">Brownies<small>1.6 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Brownies">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Brownies">+</button>
+              </span>
+            </li>
+            </ul>
+          </section>
+          <section class="order-group" aria-labelledby="group-3">
+            <h3 id="group-3">Others</h3>
+            <ul class="order-rows">
+            <li class="order-row" data-name="Matcha" data-price="2.4">
+              <span class="order-name">Matcha<small>2.4 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Matcha">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Matcha">+</button>
+              </span>
+            </li>
+            <li class="order-row" data-name="Milk" data-price="0.5">
+              <span class="order-name">Milk<small>0.5 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Milk">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Milk">+</button>
+              </span>
+            </li>
+            <li class="order-row" data-name="Mango Smoothie" data-price="1.8">
+              <span class="order-name">Mango Smoothie<small>1.8 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Mango Smoothie">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Mango Smoothie">+</button>
+              </span>
+            </li>
+            <li class="order-row" data-name="Hot Chocolate" data-price="1.4">
+              <span class="order-name">Hot Chocolate<small>1.4 OMR</small></span>
+              <span class="stepper">
+                <button type="button" class="step-btn" data-action="minus" aria-label="Remove one Hot Chocolate">&minus;</button>
+                <output class="qty" aria-live="polite">0</output>
+                <button type="button" class="step-btn" data-action="plus" aria-label="Add one Hot Chocolate">+</button>
+              </span>
+            </li>
+            </ul>
+          </section>
+        </div>
+
+        <!-- order summary and form -->
+        <aside class="order-side" aria-label="Your order">
+          <div id="order-box" class="summary-card">
+            <h2>2. Your order</h2>
+            <ul class="cart-list" id="cart-list"><li class="cart-empty">Your order is empty. Add items from the list.</li></ul>
+            <p class="cart-total"><span>Total</span> <strong id="cart-total">0.0 OMR</strong></p>
+
+			  <form id="order-form" action="https://formspree.io/f/mqpbakye" method="post" novalidate="">
+              <div class="field">
+                <label for="order-name">Name</label>
+                <input type="text" id="order-name" name="order-name" placeholder="Your name" required minlength="2" maxlength="60" autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="order-phone">Mobile number</label>
+                <input type="tel" id="order-phone" name="order-phone" placeholder="9XXXXXXX" required pattern="[79][0-9]{7}" title="8 digits starting with 7 or 9" inputmode="numeric" autocomplete="tel">
+                <span class="hint">8 digits, for example 94000045.</span>
+              </div>
+              <div class="field">
+                <label for="order-pickup">Pickup time</label>
+                <select id="order-pickup" name="order-pickup" required>
+                  <option value="">Choose when you will collect</option>
+                  <option>In 15 minutes</option>
+                  <option>In 30 minutes</option>
+                  <option>In 45 minutes</option>
+                  <option>In 1 hour</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="order-notes">Notes (optional)</label>
+                <textarea id="order-notes" name="order-notes" maxlength="200" placeholder="For example: less sugar"></textarea>
+              </div>
+
+              <fieldset class="payment">
+                <legend>Payment</legend>
+                <label class="consent">
+                  <input type="radio" id="pay-cafe" name="payment" value="pay-at-cafe" checked required>
+                  <span>Pay at the café when I collect my order</span>
+                </label>
+              </fieldset>
+
+              <label class="consent">
+                <input type="checkbox" id="order-consent" name="order-consent" required>
+                <span>I have read the <a href="#order-privacy">privacy information</a> and agree that LAYMO may use my details to prepare my order.</span>
+              </label>
+
+              <p class="form-status is-error" id="order-error" role="alert" hidden></p>
+              <button class="btn btn-dark" type="submit">Place order</button>
+            </form>
+          </div>
+
+          <!-- confirmation -->
+          <div id="order-confirmation" class="summary-card confirmation" hidden>
+            <h2 id="confirm-title" tabindex="-1">Order placed</h2>
+            <p>Order number: <strong id="confirm-number"></strong></p>
+            <p id="confirm-details"></p>
+            <ul class="cart-list" id="confirm-list"></ul>
+            <p class="cart-total"><span>Total to pay</span> <strong id="confirm-total"></strong></p>
+            <p><strong>Please pay at the café when you collect your order.</strong></p>
+            <button class="btn btn-dark" type="button" id="new-order">Start a new order</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- privacy information -->
+    <section aria-labelledby="order-privacy-title">
+      <div class="container" style="padding-top:0">
+        <div class="privacy" id="order-privacy">
+          <h2 id="order-privacy-title">Privacy information</h2>
+          <p>LAYMO collects your name, mobile number, notes and order only to prepare your order and contact you about it. We do not sell or share your details with other companies, and we keep them only as long as needed. We do not ask for card details on this website. To ask us to see or delete your data, email <a href="mailto:Laymo@gmail.com">Laymo@gmail.com</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 LAYMO Café &amp; Roastery</p>
+      <ul>
+        <li><a href="https://www.instagram.com/laymo.l6" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="contact.html#privacy">Privacy</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
